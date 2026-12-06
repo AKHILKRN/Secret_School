@@ -10,7 +10,7 @@ from datetime import date
 
 from trading_research import paper_trade
 from trading_research.config import load_settings
-from trading_research.llm import AnthropicLLM
+from trading_research.llm import AnthropicLLM, ClaudeCLILLM
 from trading_research.mock_llm import MockLLM
 from trading_research.notify import notify
 from trading_research.orchestrator import Orchestrator
@@ -20,7 +20,7 @@ from trading_research.tools import build_toolbox
 def cmd_run(args) -> int:
     cfg = load_settings(args.config, args.market)
     tools = build_toolbox(cfg, use_mock=args.mock)
-    llm = MockLLM() if args.mock else AnthropicLLM(cfg.llm)
+    llm = MockLLM() if args.mock else (ClaudeCLILLM(cfg.llm) if cfg.llm.provider == "claude_cli" else AnthropicLLM(cfg.llm))
     orch = Orchestrator(cfg, tools, llm)
     report, md = orch.run()
     n = paper_trade.record(report, cfg.resolve(cfg.paper_trade_log), cfg.pipeline.holding_period_days)

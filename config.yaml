@@ -76,8 +76,8 @@ sectors:
 
 # ---- LLM ----------------------------------------------------------------
 llm:
-  provider: anthropic
-  model: claude-sonnet-5-5          # override with LLM_MODEL in .env
+  provider: claude_cli               # claude_cli = your Claude subscription via `claude -p`; anthropic = API key
+  model: sonnet                     # alias for claude_cli; for provider=anthropic use e.g. claude-sonnet-5-5 (LLM_MODEL in .env)
   max_tokens: 8000
   temperature: null                 # leave null: some models reject the parameter
   request_timeout_s: 120
@@ -99,7 +99,7 @@ pipeline:
   shortlist_size: 15           # scalp selector shortlist handed to agents 2-6
   final_picks: 10
   max_debate_rounds: 2
-  agent_timeout_s: 240
+  agent_timeout_s: 900
   agent_retries: 2             # extra attempts after the first
   retry_backoff_s: 3
   history_days: 250

@@ -70,6 +70,32 @@ class AnthropicLLM(LLMClient):
         return extract_json(text)
 
 
+class ClaudeCLILLM(LLMClient):
+    """Uses the local Claude Code CLI (`claude -p`), i.e. your Claude subscription — no API key needed."""
+
+    def __init__(self, cfg: LLMCfg):
+        import shutil
+        if not shutil.which("claude"):
+            raise LLMError("`claude` CLI not found on PATH (install Claude Code and log in)")
+        self.cfg = cfg
+
+    def complete(self, task: str, system: str, payload: dict, schema: type[BaseModel]) -> dict:
+        import subprocess
+        prompt = (f"{system}\n{JSON_RULES}\nJSON Schema:\n{json.dumps(schema.model_json_schema())}\n\n"
+                  f"INPUT PAYLOAD (JSON):\n{json.dumps(payload, default=str)}\n\n"
+                  "Do not use any tools or read any files. Reply with the JSON object only.")
+        cmd = ["claude", "-p", "--output-format", "text", "--tools", ""]
+        if self.cfg.model:
+            cmd += ["--model", self.cfg.model]
+        try:
+            r = subprocess.run(cmd, input=prompt, capture_output=True, text=True, timeout=self.cfg.request_timeout_s * 2)
+        except subprocess.TimeoutExpired as e:
+            raise LLMError("claude CLI timed out") from e
+        if r.returncode != 0:
+            raise LLMError(f"claude CLI failed: {(r.stderr or r.stdout)[:500]}")
+        return extract_json(r.stdout)
+
+
 class LoggingLLM(LLMClient):
     """Wraps any client and writes each request/response to runs/<date>/<time>/llm_calls/."""
 
