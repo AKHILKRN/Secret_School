@@ -1,0 +1,1122 @@
+{
+  "run_id": "20261206-135642",
+  "generated_at": "2026-12-06T13:56:43+00:00",
+  "market": "NSE",
+  "mock_data": true,
+  "market_summary": "[MOCK] market mood from sentiment agent: BULLISH",
+  "picks": [
+    {
+      "rank": 1,
+      "symbol": "NTPC",
+      "direction": "SHORT",
+      "entry_low": 1059.89,
+      "entry_high": 1066.27,
+      "stop_loss": 1115.72,
+      "targets": [
+        975.35,
+        931.49
+      ],
+      "risk_reward": 1.67,
+      "confidence_pct": 63.0,
+      "key_reasons": [
+        "composite score 7.0/10",
+        "close 1063.0835 vs SMA50 1077.9222, RSI 43.6706, MACD hist -10.0389",
+        "growth rev 24.0% / profit 30.2%, ROE 26.9%",
+        "5d -6.21%, RSI 43.6706, sector Power"
+      ],
+      "key_risks": [
+        "EARNINGS on 2026-12-10"
+      ]
+    },
+    {
+      "rank": 2,
+      "symbol": "WIPRO",
+      "direction": "ACCUMULATE",
+      "entry_low": 2993.65,
+      "entry_high": 3011.66,
+      "stop_loss": 2911.83,
+      "targets": [
+        3154.03,
+        3229.73
+      ],
+      "risk_reward": 1.67,
+      "confidence_pct": 62.0,
+      "key_reasons": [
+        "composite score 6.9/10",
+        "close 3002.6543 vs SMA50 2928.0024, RSI 58.1877, MACD hist 11.4833",
+        "growth rev 23.0% / profit 18.2%, ROE 10.7%",
+        "5d 0.49%, RSI 58.1877, sector IT"
+      ],
+      "key_risks": [
+        "BOARD_MEETING on 2026-12-13"
+      ]
+    },
+    {
+      "rank": 3,
+      "symbol": "SUNPHARMA",
+      "direction": "ACCUMULATE",
+      "entry_low": 2528.72,
+      "entry_high": 2543.94,
+      "stop_loss": 2445.47,
+      "targets": [
+        2687.76,
+        2763.47
+      ],
+      "risk_reward": 1.67,
+      "confidence_pct": 61.0,
+      "key_reasons": [
+        "composite score 6.8/10",
+        "close 2536.3282 vs SMA50 2447.6261, RSI 56.5442, MACD hist 9.9135",
+        "growth rev 17.0% / profit 5.7%, ROE 9.4%",
+        "5d 6.88%, RSI 56.5442, sector Pharma"
+      ],
+      "key_risks": [
+        "DIVIDEND on 2026-12-12"
+      ]
+    },
+    {
+      "rank": 4,
+      "symbol": "CIPLA",
+      "direction": "ACCUMULATE",
+      "entry_low": 3884.93,
+      "entry_high": 3908.31,
+      "stop_loss": 3823.41,
+      "targets": [
+        4018.63,
+        4079.63
+      ],
+      "risk_reward": 1.67,
+      "confidence_pct": 59.0,
+      "key_reasons": [
+        "composite score 6.6/10",
+        "close 3896.6156 vs SMA50 3732.6393, RSI 68.3001, MACD hist 14.9964",
+        "growth rev 7.2% / profit -9.7%, ROE 16.2%",
+        "5d 6.14%, RSI 68.3001, sector Pharma"
+      ],
+      "key_risks": [
+        "broad market reversal",
+        "gap through stop-loss"
+      ]
+    },
+    {
+      "rank": 5,
+      "symbol": "TITAN",
+      "direction": "SHORT",
+      "entry_low": 1627.68,
+      "entry_high": 1637.48,
+      "stop_loss": 1710.67,
+      "targets": [
+        1502.43,
+        1437.36
+      ],
+      "risk_reward": 1.67,
+      "confidence_pct": 56.0,
+      "key_reasons": [
+        "composite score 6.3/10",
+        "close 1632.5796 vs SMA50 1948.7091, RSI 29.4632, MACD hist -15.6414",
+        "growth rev 14.1% / profit 3.3%, ROE 25.2%",
+        "5d -7.63%, RSI 29.4632, sector Consumer"
+      ],
+      "key_risks": [
+        "broad market reversal",
+        "gap through stop-loss"
+      ]
+    },
+    {
+      "rank": 6,
+      "symbol": "HCLTECH",
+      "direction": "ACCUMULATE",
+      "entry_low": 1265.22,
+      "entry_high": 1272.84,
+      "stop_loss": 1230.96,
+      "targets": [
+        1326.14
+      ],
+      "risk_reward": 1.5,
+      "confidence_pct": 56.0,
+      "key_reasons": [
+        "composite score 6.2/10",
+        "close 1269.0301 vs SMA50 1245.6809, RSI 53.4755, MACD hist -0.0004",
+        "growth rev 14.2% / profit 22.8%, ROE 26.4%",
+        "5d 8.95%, RSI 53.4755, sector IT"
+      ],
+      "key_risks": [
+        "broad market reversal",
+        "gap through stop-loss"
+      ]
+    },
+    {
+      "rank": 7,
+      "symbol": "M&M",
+      "direction": "SHORT",
+      "entry_low": 354.17,
+      "entry_high": 356.3,
+      "stop_loss": 372.13,
+      "targets": [
+        327.07,
+        312.99
+      ],
+      "risk_reward": 1.67,
+      "confidence_pct": 54.0,
+      "key_reasons": [
+        "composite score 6.0/10",
+        "close 355.2335 vs SMA50 359.7015, RSI 45.8496, MACD hist -0.7543",
+        "growth rev 1.8% / profit 20.2%, ROE 16.2%",
+        "5d -3.98%, RSI 45.8496, sector Auto"
+      ],
+      "key_risks": [
+        "[MOCK] M&M reports muted order inflow",
+        "[MOCK] M&M faces regulatory query"
+      ]
+    },
+    {
+      "rank": 8,
+      "symbol": "HINDALCO",
+      "direction": "ACCUMULATE",
+      "entry_low": 2835.57,
+      "entry_high": 2852.64,
+      "stop_loss": 2758.78,
+      "targets": [
+        2972.09
+      ],
+      "risk_reward": 1.5,
+      "confidence_pct": 54.0,
+      "key_reasons": [
+        "composite score 6.0/10",
+        "close 2844.1062 vs SMA50 2866.6771, RSI 48.6635, MACD hist 0.8927",
+        "growth rev 12.2% / profit 9.7%, ROE 15.6%",
+        "5d 0.88%, RSI 48.6635, sector Metal"
+      ],
+      "key_risks": [
+        "broad market reversal",
+        "gap through stop-loss"
+      ]
+    },
+    {
+      "rank": 9,
+      "symbol": "MARUTI",
+      "direction": "ACCUMULATE",
+      "entry_low": 857.59,
+      "entry_high": 862.75,
+      "stop_loss": 834.36,
+      "targets": [
+        898.88
+      ],
+      "risk_reward": 1.5,
+      "confidence_pct": 53.0,
+      "key_reasons": [
+        "composite score 5.9/10",
+        "close 860.1692 vs SMA50 880.3922, RSI 50.1269, MACD hist 3.9365",
+        "growth rev 8.3% / profit 22.0%, ROE 7.2%",
+        "5d 3.57%, RSI 50.1269, sector Auto"
+      ],
+      "key_risks": [
+        "[MOCK] MARUTI reports muted order inflow"
+      ]
+    },
+    {
+      "rank": 10,
+      "symbol": "HDFCBANK",
+      "direction": "ACCUMULATE",
+      "entry_low": 3180.6,
+      "entry_high": 3199.74,
+      "stop_loss": 3094.46,
+      "targets": [
+        3333.73
+      ],
+      "risk_reward": 1.5,
+      "confidence_pct": 52.0,
+      "key_reasons": [
+        "composite score 5.8/10",
+        "close 3190.1698 vs SMA50 3215.6505, RSI 50.4503, MACD hist 2.3195",
+        "growth rev -3.5% / profit 33.7%, ROE 8.3%",
+        "5d 1.93%, RSI 50.4503, sector Bank"
+      ],
+      "key_risks": [
+        "[MOCK] HDFCBANK reports muted order inflow",
+        "[MOCK] HDFCBANK faces regulatory query"
+      ]
+    }
+  ],
+  "score_matrix": [
+    {
+      "symbol": "NTPC",
+      "scalp": 7.15,
+      "fundamental": 9.0,
+      "sentiment": 4.0,
+      "technical": 8.0,
+      "news": "no items found",
+      "event_flag": "2026-12-10 EARNINGS"
+    },
+    {
+      "symbol": "WIPRO",
+      "scalp": 7.42,
+      "fundamental": 6.5,
+      "sentiment": 5.5,
+      "technical": 8.0,
+      "news": "no items found",
+      "event_flag": "2026-12-13 BOARD_MEETING"
+    },
+    {
+      "symbol": "SUNPHARMA",
+      "scalp": 6.52,
+      "fundamental": 5.5,
+      "sentiment": 7.0,
+      "technical": 8.0,
+      "news": "no items found",
+      "event_flag": "2026-12-12 DIVIDEND"
+    },
+    {
+      "symbol": "CIPLA",
+      "scalp": 6.94,
+      "fundamental": 4.5,
+      "sentiment": 7.0,
+      "technical": 8.0,
+      "news": "1 positive, 1 neutral",
+      "event_flag": ""
+    },
+    {
+      "symbol": "TITAN",
+      "scalp": 6.6,
+      "fundamental": 7.5,
+      "sentiment": 4.0,
+      "technical": 7.0,
+      "news": "1 neutral",
+      "event_flag": ""
+    },
+    {
+      "symbol": "HCLTECH",
+      "scalp": 5.42,
+      "fundamental": 7.5,
+      "sentiment": 7.0,
+      "technical": 5.0,
+      "news": "2 neutral, 1 positive",
+      "event_flag": ""
+    },
+    {
+      "symbol": "M&M",
+      "scalp": 5.67,
+      "fundamental": 6.5,
+      "sentiment": 4.0,
+      "technical": 8.0,
+      "news": "2 negative, 1 positive",
+      "event_flag": ""
+    },
+    {
+      "symbol": "HINDALCO",
+      "scalp": 6.5,
+      "fundamental": 6.0,
+      "sentiment": 5.5,
+      "technical": 6.0,
+      "news": "no items found",
+      "event_flag": ""
+    },
+    {
+      "symbol": "MARUTI",
+      "scalp": 5.25,
+      "fundamental": 6.5,
+      "sentiment": 7.0,
+      "technical": 5.0,
+      "news": "1 negative, 1 positive",
+      "event_flag": ""
+    },
+    {
+      "symbol": "HDFCBANK",
+      "scalp": 7.25,
+      "fundamental": 5.5,
+      "sentiment": 5.5,
+      "technical": 5.0,
+      "news": "2 negative, 1 neutral",
+      "event_flag": ""
+    }
+  ],
+  "debate_summary": "[MOCK] 2 debate round(s); 0 conflict(s) left unresolved. Picks ranked by composite of scalp/fundamental/sentiment/technical scores; 5 shortlisted stocks dropped on lower composite.",
+  "debate": [
+    {
+      "round": 1,
+      "statements": [
+        {
+          "agent": "scalp_selector",
+          "symbol": "WIPRO",
+          "stance": "FOR",
+          "argument": "scalp score 7.4: volume spike"
+        },
+        {
+          "agent": "scalp_selector",
+          "symbol": "HDFCBANK",
+          "stance": "FOR",
+          "argument": "scalp score 7.2: gap setup"
+        },
+        {
+          "agent": "scalp_selector",
+          "symbol": "AXISBANK",
+          "stance": "FOR",
+          "argument": "scalp score 7.2: gap setup"
+        },
+        {
+          "agent": "scalp_selector",
+          "symbol": "NTPC",
+          "stance": "FOR",
+          "argument": "scalp score 7.2: volume spike"
+        },
+        {
+          "agent": "scalp_selector",
+          "symbol": "CIPLA",
+          "stance": "FOR",
+          "argument": "scalp score 6.9: volume spike"
+        },
+        {
+          "agent": "scalp_selector",
+          "symbol": "ICICIBANK",
+          "stance": "FOR",
+          "argument": "scalp score 6.8: volume spike"
+        },
+        {
+          "agent": "scalp_selector",
+          "symbol": "TITAN",
+          "stance": "FOR",
+          "argument": "scalp score 6.6: gap setup"
+        },
+        {
+          "agent": "scalp_selector",
+          "symbol": "SUNPHARMA",
+          "stance": "FOR",
+          "argument": "scalp score 6.5: volume spike"
+        },
+        {
+          "agent": "fundamental",
+          "symbol": "WIPRO",
+          "stance": "FOR",
+          "argument": "fundamental score 6.5: growth rev 23.0% / profit 18.2%, ROE 10.7%"
+        },
+        {
+          "agent": "fundamental",
+          "symbol": "NTPC",
+          "stance": "FOR",
+          "argument": "fundamental score 9.0: growth rev 24.0% / profit 30.2%, ROE 26.9%"
+        },
+        {
+          "agent": "fundamental",
+          "symbol": "ICICIBANK",
+          "stance": "AGAINST",
+          "argument": "fundamental score 3.5; flags ['high debt/equity 1.73', 'profit contracting']"
+        },
+        {
+          "agent": "fundamental",
+          "symbol": "TITAN",
+          "stance": "FOR",
+          "argument": "fundamental score 7.5: growth rev 14.1% / profit 3.3%, ROE 25.2%"
+        },
+        {
+          "agent": "fundamental",
+          "symbol": "M&M",
+          "stance": "FOR",
+          "argument": "fundamental score 6.5: growth rev 1.8% / profit 20.2%, ROE 16.2%"
+        },
+        {
+          "agent": "fundamental",
+          "symbol": "HCLTECH",
+          "stance": "FOR",
+          "argument": "fundamental score 7.5: growth rev 14.2% / profit 22.8%, ROE 26.4%"
+        },
+        {
+          "agent": "fundamental",
+          "symbol": "MARUTI",
+          "stance": "FOR",
+          "argument": "fundamental score 6.5: growth rev 8.3% / profit 22.0%, ROE 7.2%"
+        },
+        {
+          "agent": "fundamental",
+          "symbol": "TATAMOTORS",
+          "stance": "FOR",
+          "argument": "fundamental score 6.5: growth rev 17.4% / profit 8.6%, ROE 19.0%"
+        },
+        {
+          "agent": "sentiment",
+          "symbol": "AXISBANK",
+          "stance": "AGAINST",
+          "argument": "sentiment 4.0: 5d -3.38%, RSI 35.7121, sector Bank"
+        },
+        {
+          "agent": "sentiment",
+          "symbol": "NTPC",
+          "stance": "AGAINST",
+          "argument": "sentiment 4.0: 5d -6.21%, RSI 43.6706, sector Power"
+        },
+        {
+          "agent": "sentiment",
+          "symbol": "CIPLA",
+          "stance": "FOR",
+          "argument": "sentiment 7.0: 5d 6.14%, RSI 68.3001, sector Pharma"
+        },
+        {
+          "agent": "sentiment",
+          "symbol": "ICICIBANK",
+          "stance": "AGAINST",
+          "argument": "sentiment 4.0: 5d -2.3%, RSI 42.4952, sector Bank"
+        },
+        {
+          "agent": "sentiment",
+          "symbol": "TITAN",
+          "stance": "AGAINST",
+          "argument": "sentiment 4.0: 5d -7.63%, RSI 29.4632, sector Consumer"
+        },
+        {
+          "agent": "sentiment",
+          "symbol": "SUNPHARMA",
+          "stance": "FOR",
+          "argument": "sentiment 7.0: 5d 6.88%, RSI 56.5442, sector Pharma"
+        },
+        {
+          "agent": "sentiment",
+          "symbol": "M&M",
+          "stance": "AGAINST",
+          "argument": "sentiment 4.0: 5d -3.98%, RSI 45.8496, sector Auto"
+        },
+        {
+          "agent": "sentiment",
+          "symbol": "HCLTECH",
+          "stance": "FOR",
+          "argument": "sentiment 7.0: 5d 8.95%, RSI 53.4755, sector IT"
+        },
+        {
+          "agent": "technical",
+          "symbol": "WIPRO",
+          "stance": "FOR",
+          "argument": "LONG setup, score 8.0: close 3002.6543 vs SMA50 2928.0024, RSI 58.1877, MACD hist 11.4833"
+        },
+        {
+          "agent": "technical",
+          "symbol": "AXISBANK",
+          "stance": "FOR",
+          "argument": "SHORT setup, score 7.0: close 2261.3785 vs SMA50 2490.9966, RSI 35.7121, MACD hist -2.2101"
+        },
+        {
+          "agent": "technical",
+          "symbol": "NTPC",
+          "stance": "FOR",
+          "argument": "SHORT setup, score 8.0: close 1063.0835 vs SMA50 1077.9222, RSI 43.6706, MACD hist -10.0389"
+        },
+        {
+          "agent": "technical",
+          "symbol": "CIPLA",
+          "stance": "FOR",
+          "argument": "LONG setup, score 8.0: close 3896.6156 vs SMA50 3732.6393, RSI 68.3001, MACD hist 14.9964"
+        },
+        {
+          "agent": "technical",
+          "symbol": "ICICIBANK",
+          "stance": "FOR",
+          "argument": "SHORT setup, score 8.0: close 3165.3765 vs SMA50 3238.2552, RSI 42.4952, MACD hist -11.6756"
+        },
+        {
+          "agent": "technical",
+          "symbol": "TITAN",
+          "stance": "FOR",
+          "argument": "SHORT setup, score 7.0: close 1632.5796 vs SMA50 1948.7091, RSI 29.4632, MACD hist -15.6414"
+        },
+        {
+          "agent": "technical",
+          "symbol": "SUNPHARMA",
+          "stance": "FOR",
+          "argument": "LONG setup, score 8.0: close 2536.3282 vs SMA50 2447.6261, RSI 56.5442, MACD hist 9.9135"
+        },
+        {
+          "agent": "technical",
+          "symbol": "M&M",
+          "stance": "FOR",
+          "argument": "SHORT setup, score 8.0: close 355.2335 vs SMA50 359.7015, RSI 45.8496, MACD hist -0.7543"
+        },
+        {
+          "agent": "news",
+          "symbol": "HDFCBANK",
+          "stance": "AGAINST",
+          "argument": "negative headline: [MOCK] HDFCBANK reports muted order inflow"
+        },
+        {
+          "agent": "news",
+          "symbol": "HDFCBANK",
+          "stance": "AGAINST",
+          "argument": "negative headline: [MOCK] HDFCBANK faces regulatory query"
+        },
+        {
+          "agent": "news",
+          "symbol": "AXISBANK",
+          "stance": "FOR",
+          "argument": "positive headline: [MOCK] AXISBANK beats estimates"
+        },
+        {
+          "agent": "news",
+          "symbol": "AXISBANK",
+          "stance": "FOR",
+          "argument": "positive headline: [MOCK] AXISBANK announces capacity expansion"
+        },
+        {
+          "agent": "news",
+          "symbol": "AXISBANK",
+          "stance": "FOR",
+          "argument": "positive headline: [MOCK] AXISBANK beats estimates"
+        },
+        {
+          "agent": "news",
+          "symbol": "CIPLA",
+          "stance": "FOR",
+          "argument": "positive headline: [MOCK] CIPLA announces capacity expansion"
+        },
+        {
+          "agent": "news",
+          "symbol": "ICICIBANK",
+          "stance": "AGAINST",
+          "argument": "negative headline: [MOCK] ICICIBANK faces regulatory query"
+        },
+        {
+          "agent": "news",
+          "symbol": "M&M",
+          "stance": "AGAINST",
+          "argument": "negative headline: [MOCK] M&M reports muted order inflow"
+        },
+        {
+          "agent": "calendar",
+          "symbol": "ICICIBANK",
+          "stance": "AGAINST",
+          "argument": "BOARD_MEETING on 2026-12-06: event risk"
+        },
+        {
+          "agent": "calendar",
+          "symbol": "AXISBANK",
+          "stance": "AGAINST",
+          "argument": "EARNINGS on 2026-12-10: event risk"
+        },
+        {
+          "agent": "calendar",
+          "symbol": "NTPC",
+          "stance": "AGAINST",
+          "argument": "EARNINGS on 2026-12-10: event risk"
+        },
+        {
+          "agent": "calendar",
+          "symbol": "SUNPHARMA",
+          "stance": "AGAINST",
+          "argument": "DIVIDEND on 2026-12-12: event risk"
+        },
+        {
+          "agent": "calendar",
+          "symbol": "WIPRO",
+          "stance": "AGAINST",
+          "argument": "BOARD_MEETING on 2026-12-13: event risk"
+        }
+      ],
+      "conflicts": [
+        {
+          "symbol": "WIPRO",
+          "issue": "3 agents for vs 1 against",
+          "resolved": true,
+          "resolution": "supporting evidence outweighs the objection; size down"
+        },
+        {
+          "symbol": "HDFCBANK",
+          "issue": "1 agents for vs 2 against",
+          "resolved": false,
+          "resolution": ""
+        },
+        {
+          "symbol": "AXISBANK",
+          "issue": "5 agents for vs 2 against",
+          "resolved": true,
+          "resolution": "supporting evidence outweighs the objection; size down"
+        },
+        {
+          "symbol": "NTPC",
+          "issue": "3 agents for vs 2 against",
+          "resolved": false,
+          "resolution": ""
+        },
+        {
+          "symbol": "ICICIBANK",
+          "issue": "2 agents for vs 4 against",
+          "resolved": false,
+          "resolution": ""
+        },
+        {
+          "symbol": "TITAN",
+          "issue": "3 agents for vs 1 against",
+          "resolved": true,
+          "resolution": "supporting evidence outweighs the objection; size down"
+        },
+        {
+          "symbol": "SUNPHARMA",
+          "issue": "3 agents for vs 1 against",
+          "resolved": true,
+          "resolution": "supporting evidence outweighs the objection; size down"
+        },
+        {
+          "symbol": "M&M",
+          "issue": "2 agents for vs 2 against",
+          "resolved": false,
+          "resolution": ""
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "statements": [
+        {
+          "agent": "scalp_selector",
+          "symbol": "HDFCBANK",
+          "stance": "FOR",
+          "argument": "round 2 rebuttal: scalp score 7.2: gap setup"
+        },
+        {
+          "agent": "scalp_selector",
+          "symbol": "NTPC",
+          "stance": "FOR",
+          "argument": "round 2 rebuttal: scalp score 7.2: volume spike"
+        },
+        {
+          "agent": "scalp_selector",
+          "symbol": "ICICIBANK",
+          "stance": "FOR",
+          "argument": "round 2 rebuttal: scalp score 6.8: volume spike"
+        },
+        {
+          "agent": "fundamental",
+          "symbol": "NTPC",
+          "stance": "FOR",
+          "argument": "round 2 rebuttal: fundamental score 9.0: growth rev 24.0% / profit 30.2%, ROE 26.9%"
+        },
+        {
+          "agent": "fundamental",
+          "symbol": "ICICIBANK",
+          "stance": "NEUTRAL",
+          "argument": "round 2 rebuttal: fundamental score 3.5; flags ['high debt/equity 1.73', 'profit contracting']"
+        },
+        {
+          "agent": "fundamental",
+          "symbol": "M&M",
+          "stance": "FOR",
+          "argument": "round 2 rebuttal: fundamental score 6.5: growth rev 1.8% / profit 20.2%, ROE 16.2%"
+        },
+        {
+          "agent": "sentiment",
+          "symbol": "NTPC",
+          "stance": "NEUTRAL",
+          "argument": "round 2 rebuttal: sentiment 4.0: 5d -6.21%, RSI 43.6706, sector Power"
+        },
+        {
+          "agent": "sentiment",
+          "symbol": "ICICIBANK",
+          "stance": "NEUTRAL",
+          "argument": "round 2 rebuttal: sentiment 4.0: 5d -2.3%, RSI 42.4952, sector Bank"
+        },
+        {
+          "agent": "sentiment",
+          "symbol": "M&M",
+          "stance": "NEUTRAL",
+          "argument": "round 2 rebuttal: sentiment 4.0: 5d -3.98%, RSI 45.8496, sector Auto"
+        },
+        {
+          "agent": "technical",
+          "symbol": "NTPC",
+          "stance": "FOR",
+          "argument": "round 2 rebuttal: SHORT setup, score 8.0: close 1063.0835 vs SMA50 1077.9222, RSI 43.6706, MACD hist -10.0389"
+        },
+        {
+          "agent": "technical",
+          "symbol": "ICICIBANK",
+          "stance": "FOR",
+          "argument": "round 2 rebuttal: SHORT setup, score 8.0: close 3165.3765 vs SMA50 3238.2552, RSI 42.4952, MACD hist -11.6756"
+        },
+        {
+          "agent": "technical",
+          "symbol": "M&M",
+          "stance": "FOR",
+          "argument": "round 2 rebuttal: SHORT setup, score 8.0: close 355.2335 vs SMA50 359.7015, RSI 45.8496, MACD hist -0.7543"
+        },
+        {
+          "agent": "news",
+          "symbol": "HDFCBANK",
+          "stance": "NEUTRAL",
+          "argument": "round 2 rebuttal: negative headline: [MOCK] HDFCBANK reports muted order inflow"
+        },
+        {
+          "agent": "news",
+          "symbol": "HDFCBANK",
+          "stance": "NEUTRAL",
+          "argument": "round 2 rebuttal: negative headline: [MOCK] HDFCBANK faces regulatory query"
+        },
+        {
+          "agent": "news",
+          "symbol": "ICICIBANK",
+          "stance": "NEUTRAL",
+          "argument": "round 2 rebuttal: negative headline: [MOCK] ICICIBANK faces regulatory query"
+        },
+        {
+          "agent": "news",
+          "symbol": "M&M",
+          "stance": "NEUTRAL",
+          "argument": "round 2 rebuttal: negative headline: [MOCK] M&M reports muted order inflow"
+        },
+        {
+          "agent": "news",
+          "symbol": "M&M",
+          "stance": "NEUTRAL",
+          "argument": "round 2 rebuttal: negative headline: [MOCK] M&M faces regulatory query"
+        },
+        {
+          "agent": "news",
+          "symbol": "M&M",
+          "stance": "FOR",
+          "argument": "round 2 rebuttal: positive headline: [MOCK] M&M announces capacity expansion"
+        },
+        {
+          "agent": "calendar",
+          "symbol": "ICICIBANK",
+          "stance": "NEUTRAL",
+          "argument": "round 2 rebuttal: BOARD_MEETING on 2026-12-06: event risk"
+        },
+        {
+          "agent": "calendar",
+          "symbol": "NTPC",
+          "stance": "NEUTRAL",
+          "argument": "round 2 rebuttal: EARNINGS on 2026-12-10: event risk"
+        }
+      ],
+      "conflicts": []
+    }
+  ],
+  "portfolio": {
+    "actions": [
+      {
+        "symbol": "RELIANCE",
+        "action": "HOLD",
+        "reason": "no new signal in this run's analysis",
+        "weight_pct": 3.59,
+        "suggested_qty_change": null,
+        "related_events": []
+      },
+      {
+        "symbol": "HDFCBANK",
+        "action": "REDUCE",
+        "reason": "weight 30.62% exceeds 20.0% single-position limit",
+        "weight_pct": 30.62,
+        "suggested_qty_change": -20,
+        "related_events": []
+      },
+      {
+        "symbol": "INFY",
+        "action": "HOLD",
+        "reason": "no new signal in this run's analysis",
+        "weight_pct": 10.5,
+        "suggested_qty_change": null,
+        "related_events": []
+      },
+      {
+        "symbol": "TCS",
+        "action": "HOLD",
+        "reason": "no new signal in this run's analysis",
+        "weight_pct": 0.68,
+        "suggested_qty_change": null,
+        "related_events": []
+      },
+      {
+        "symbol": "ITC",
+        "action": "REDUCE",
+        "reason": "weight 54.61% exceeds 20.0% single-position limit",
+        "weight_pct": 54.61,
+        "suggested_qty_change": -60,
+        "related_events": []
+      }
+    ],
+    "sector_exposure_pct": {
+      "Energy": 3.59,
+      "Bank": 30.62,
+      "IT": 11.18,
+      "FMCG": 54.61
+    },
+    "warnings": [
+      "HDFCBANK is 30.62% of the portfolio (limit 20.0%)",
+      "ITC is 54.61% of the portfolio (limit 20.0%)",
+      "sector FMCG is 54.61% of the portfolio (limit 40.0%)"
+    ],
+    "new_ideas_not_held": [
+      "NTPC",
+      "WIPRO",
+      "SUNPHARMA",
+      "CIPLA",
+      "TITAN",
+      "HCLTECH",
+      "M&M",
+      "HINDALCO",
+      "MARUTI"
+    ],
+    "summary": "[MOCK] rule-based portfolio suggestions"
+  },
+  "upcoming_events": [
+    {
+      "date": "2026-12-06",
+      "type": "BOARD_MEETING",
+      "description": "[MOCK] ICICIBANK board meeting",
+      "symbol": "ICICIBANK",
+      "relates_to": "CANDIDATE",
+      "risk_note": "check details",
+      "source": {
+        "name": "MOCK DATA (synthetic — not real market data)",
+        "url": null,
+        "timestamp": "2026-12-06"
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "type": "FNO_EXPIRY",
+      "description": "Index F&O weekly expiry (rule from config: weekday=1; verify against exchange circular)",
+      "symbol": null,
+      "relates_to": "MARKET",
+      "risk_note": "expiry-day volatility / pinning",
+      "source": {
+        "name": "derived from config.yaml",
+        "url": null,
+        "timestamp": "2026-12-06"
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "type": "EARNINGS",
+      "description": "[MOCK] AXISBANK earnings",
+      "symbol": "AXISBANK",
+      "relates_to": "CANDIDATE",
+      "risk_note": "results can gap the stock either way; avoid holding size through the print",
+      "source": {
+        "name": "MOCK DATA (synthetic — not real market data)",
+        "url": null,
+        "timestamp": "2026-12-06"
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "type": "EARNINGS",
+      "description": "[MOCK] NTPC earnings",
+      "symbol": "NTPC",
+      "relates_to": "CANDIDATE",
+      "risk_note": "results can gap the stock either way; avoid holding size through the print",
+      "source": {
+        "name": "MOCK DATA (synthetic — not real market data)",
+        "url": null,
+        "timestamp": "2026-12-06"
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "type": "DIVIDEND",
+      "description": "[MOCK] SUNPHARMA dividend",
+      "symbol": "SUNPHARMA",
+      "relates_to": "CANDIDATE",
+      "risk_note": "price adjusts ex-date",
+      "source": {
+        "name": "MOCK DATA (synthetic — not real market data)",
+        "url": null,
+        "timestamp": "2026-12-06"
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "type": "BOARD_MEETING",
+      "description": "[MOCK] WIPRO board meeting",
+      "symbol": "WIPRO",
+      "relates_to": "CANDIDATE",
+      "risk_note": "check details",
+      "source": {
+        "name": "MOCK DATA (synthetic — not real market data)",
+        "url": null,
+        "timestamp": "2026-12-06"
+      }
+    }
+  ],
+  "news_highlights": [
+    {
+      "symbol": "HDFCBANK",
+      "scope": "STOCK",
+      "headline": "[MOCK] HDFCBANK reports muted order inflow",
+      "summary": "Synthetic headline #1 generated for dry-run testing only.",
+      "impact": "NEGATIVE",
+      "url": "https://example.invalid/mock-news/HDFCBANK/1",
+      "published_at": "2026-12-06T09:56+00:00"
+    },
+    {
+      "symbol": "HDFCBANK",
+      "scope": "STOCK",
+      "headline": "[MOCK] HDFCBANK sees analyst target change",
+      "summary": "Synthetic headline #2 generated for dry-run testing only.",
+      "impact": "NEUTRAL",
+      "url": "https://example.invalid/mock-news/HDFCBANK/2",
+      "published_at": "2026-12-01T01:56+00:00"
+    },
+    {
+      "symbol": "HDFCBANK",
+      "scope": "STOCK",
+      "headline": "[MOCK] HDFCBANK faces regulatory query",
+      "summary": "Synthetic headline #3 generated for dry-run testing only.",
+      "impact": "NEGATIVE",
+      "url": "https://example.invalid/mock-news/HDFCBANK/3",
+      "published_at": "2026-12-03T05:56+00:00"
+    },
+    {
+      "symbol": "CIPLA",
+      "scope": "STOCK",
+      "headline": "[MOCK] CIPLA announces capacity expansion",
+      "summary": "Synthetic headline #1 generated for dry-run testing only.",
+      "impact": "POSITIVE",
+      "url": "https://example.invalid/mock-news/CIPLA/1",
+      "published_at": "2026-12-04T17:56+00:00"
+    },
+    {
+      "symbol": "CIPLA",
+      "scope": "STOCK",
+      "headline": "[MOCK] CIPLA sees analyst target change",
+      "summary": "Synthetic headline #2 generated for dry-run testing only.",
+      "impact": "NEUTRAL",
+      "url": "https://example.invalid/mock-news/CIPLA/2",
+      "published_at": "2026-12-02T17:56+00:00"
+    },
+    {
+      "symbol": "TITAN",
+      "scope": "STOCK",
+      "headline": "[MOCK] TITAN sees analyst target change",
+      "summary": "Synthetic headline #1 generated for dry-run testing only.",
+      "impact": "NEUTRAL",
+      "url": "https://example.invalid/mock-news/TITAN/1",
+      "published_at": "2026-12-04T13:56+00:00"
+    },
+    {
+      "symbol": "M&M",
+      "scope": "STOCK",
+      "headline": "[MOCK] M&M reports muted order inflow",
+      "summary": "Synthetic headline #1 generated for dry-run testing only.",
+      "impact": "NEGATIVE",
+      "url": "https://example.invalid/mock-news/M&M/1",
+      "published_at": "2026-12-04T23:56+00:00"
+    },
+    {
+      "symbol": "M&M",
+      "scope": "STOCK",
+      "headline": "[MOCK] M&M faces regulatory query",
+      "summary": "Synthetic headline #2 generated for dry-run testing only.",
+      "impact": "NEGATIVE",
+      "url": "https://example.invalid/mock-news/M&M/2",
+      "published_at": "2026-11-30T19:56+00:00"
+    },
+    {
+      "symbol": "M&M",
+      "scope": "STOCK",
+      "headline": "[MOCK] M&M announces capacity expansion",
+      "summary": "Synthetic headline #3 generated for dry-run testing only.",
+      "impact": "POSITIVE",
+      "url": "https://example.invalid/mock-news/M&M/3",
+      "published_at": "2026-12-05T10:56+00:00"
+    },
+    {
+      "symbol": "HCLTECH",
+      "scope": "STOCK",
+      "headline": "[MOCK] HCLTECH sees analyst target change",
+      "summary": "Synthetic headline #1 generated for dry-run testing only.",
+      "impact": "NEUTRAL",
+      "url": "https://example.invalid/mock-news/HCLTECH/1",
+      "published_at": "2026-12-03T12:56+00:00"
+    },
+    {
+      "symbol": "HCLTECH",
+      "scope": "STOCK",
+      "headline": "[MOCK] HCLTECH sees analyst target change",
+      "summary": "Synthetic headline #2 generated for dry-run testing only.",
+      "impact": "NEUTRAL",
+      "url": "https://example.invalid/mock-news/HCLTECH/2",
+      "published_at": "2026-11-29T19:56+00:00"
+    },
+    {
+      "symbol": "HCLTECH",
+      "scope": "STOCK",
+      "headline": "[MOCK] HCLTECH announces capacity expansion",
+      "summary": "Synthetic headline #3 generated for dry-run testing only.",
+      "impact": "POSITIVE",
+      "url": "https://example.invalid/mock-news/HCLTECH/3",
+      "published_at": "2026-11-30T01:56+00:00"
+    },
+    {
+      "symbol": "MARUTI",
+      "scope": "STOCK",
+      "headline": "[MOCK] MARUTI reports muted order inflow",
+      "summary": "Synthetic headline #1 generated for dry-run testing only.",
+      "impact": "NEGATIVE",
+      "url": "https://example.invalid/mock-news/MARUTI/1",
+      "published_at": "2026-12-05T18:56+00:00"
+    },
+    {
+      "symbol": "MARUTI",
+      "scope": "STOCK",
+      "headline": "[MOCK] MARUTI announces capacity expansion",
+      "summary": "Synthetic headline #2 generated for dry-run testing only.",
+      "impact": "POSITIVE",
+      "url": "https://example.invalid/mock-news/MARUTI/2",
+      "published_at": "2026-12-03T07:56+00:00"
+    }
+  ],
+  "agent_status": [
+    {
+      "agent": "scalp_selector",
+      "status": "ok",
+      "attempts": 1,
+      "duration_s": 0.24,
+      "error": null
+    },
+    {
+      "agent": "calendar",
+      "status": "ok",
+      "attempts": 1,
+      "duration_s": 0.06,
+      "error": null
+    },
+    {
+      "agent": "fundamental",
+      "status": "ok",
+      "attempts": 1,
+      "duration_s": 0.14,
+      "error": null
+    },
+    {
+      "agent": "news",
+      "status": "ok",
+      "attempts": 1,
+      "duration_s": 0.16,
+      "error": null
+    },
+    {
+      "agent": "technical",
+      "status": "ok",
+      "attempts": 1,
+      "duration_s": 0.26,
+      "error": null
+    },
+    {
+      "agent": "sentiment",
+      "status": "ok",
+      "attempts": 1,
+      "duration_s": 0.27,
+      "error": null
+    },
+    {
+      "agent": "trading_specialist",
+      "status": "ok",
+      "attempts": 1,
+      "duration_s": 0.01,
+      "error": null
+    },
+    {
+      "agent": "portfolio_review",
+      "status": "ok",
+      "attempts": 1,
+      "duration_s": 0.0,
+      "error": null
+    }
+  ],
+  "warnings": [],
+  "disclaimer": "RESEARCH ONLY — not investment advice. These are model-generated ideas built on possibly incomplete or delayed data. No orders are placed. Trading, especially short-selling and scalping, can lose more than you invest. Verify every number independently and use your own stop-losses and position sizing."
+}

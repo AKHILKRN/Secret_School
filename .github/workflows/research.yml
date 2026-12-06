@@ -1,0 +1,44 @@
+name: weekly-trading-research
+on:
+  schedule:              # 15:30 UTC = 21:00 IST on Sun, Wed, Fri
+    - cron: "30 15 * * 0,3,5"
+  workflow_dispatch:
+    inputs:
+      mock:
+        description: "Dry run with synthetic data (no API keys needed)"
+        type: boolean
+        default: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - run: pip install -r requirements.txt
+      - run: python -m pytest -q
+      - name: Restore paper-trade log
+        uses: actions/cache@v4
+        with:
+          path: data
+          key: paper-trades-${{ github.run_id }}
+          restore-keys: paper-trades-
+      - name: Run research
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          LLM_MODEL: ${{ vars.LLM_MODEL }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          EMAIL_FROM: ${{ secrets.EMAIL_FROM }}
+          EMAIL_TO: ${{ secrets.EMAIL_TO }}
+        run: |
+          python main.py evaluate || true      # score earlier suggestions first
+          if [ "${{ inputs.mock }}" = "true" ]; then python main.py run --mock;
+          else python main.py run --telegram; fi   # drop --telegram / add --email as you like
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: research-${{ github.run_id }}, path: "runs/\ndata/"}

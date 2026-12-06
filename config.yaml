@@ -1,0 +1,129 @@
+# ---- Market -------------------------------------------------------------
+market: NSE            # key into `markets` below (NSE | US | add your own)
+
+markets:
+  NSE:
+    country: India
+    currency: INR
+    yf_suffix: ".NS"
+    index_symbol: "^NSEI"          # Nifty 50 (yfinance)
+    vix_symbol: "^INDIAVIX"        # India VIX
+    sector_index_symbols:          # used for sector rotation
+      Bank: "^NSEBANK"
+      IT: "^CNXIT"
+      Auto: "^CNXAUTO"
+      Pharma: "^CNXPHARMA"
+      FMCG: "^CNXFMCG"
+      Metal: "^CNXMETAL"
+      Energy: "^CNXENERGY"
+    universe_file: universe/nse.txt
+    timezone: Asia/Kolkata
+    fno_expiry_weekday: 1          # 0=Mon … 1=Tue. VERIFY against current NSE circulars.
+    news_query_suffix: "NSE India stock"
+  US:
+    country: USA
+    currency: USD
+    yf_suffix: ""
+    index_symbol: "^GSPC"
+    vix_symbol: "^VIX"
+    sector_index_symbols: {Tech: "XLK", Financials: "XLF", Energy: "XLE", Health: "XLV", Staples: "XLP"}
+    universe_file: universe/us.txt
+    timezone: America/New_York
+    fno_expiry_weekday: 4          # monthly equity options: 3rd Friday (approximated as weekly Fri)
+    news_query_suffix: "stock"
+
+portfolio_file: portfolio.csv
+
+# ---- Sector map (symbol -> sector) used for exposure warnings -----------
+# Anything missing is reported as "Unclassified" (never guessed).
+sectors:
+  RELIANCE: Energy
+  ONGC: Energy
+  BPCL: Energy
+  COALINDIA: Energy
+  HDFCBANK: Bank
+  ICICIBANK: Bank
+  SBIN: Bank
+  KOTAKBANK: Bank
+  AXISBANK: Bank
+  INDUSINDBK: Bank
+  TCS: IT
+  INFY: IT
+  WIPRO: IT
+  HCLTECH: IT
+  TECHM: IT
+  ITC: FMCG
+  HINDUNILVR: FMCG
+  NESTLEIND: FMCG
+  BRITANNIA: FMCG
+  TATACONSUM: FMCG
+  MARUTI: Auto
+  TATAMOTORS: Auto
+  M&M: Auto
+  EICHERMOT: Auto
+  HEROMOTOCO: Auto
+  BAJAJ-AUTO: Auto
+  SUNPHARMA: Pharma
+  CIPLA: Pharma
+  DRREDDY: Pharma
+  DIVISLAB: Pharma
+  NTPC: Power
+  POWERGRID: Power
+  TITAN: Consumer
+  TATASTEEL: Metal
+  JSWSTEEL: Metal
+  HINDALCO: Metal
+
+# ---- LLM ----------------------------------------------------------------
+llm:
+  provider: anthropic
+  model: claude-sonnet-5-5          # override with LLM_MODEL in .env
+  max_tokens: 8000
+  temperature: null                 # leave null: some models reject the parameter
+  request_timeout_s: 120
+
+# ---- Data providers (swap by name; override via .env) -------------------
+providers:
+  prices: yfinance
+  fundamentals: yfinance
+  news: google_rss
+  calendar: yfinance
+  sentiment: yfinance          # FII/DII + PCR are "unavailable" unless you add a provider
+cache:
+  dir: .cache
+  ttl_minutes: 60
+
+# ---- Pipeline -----------------------------------------------------------
+pipeline:
+  scalp_prefilter: 25          # deterministic screen keeps this many for the LLM
+  shortlist_size: 15           # scalp selector shortlist handed to agents 2-6
+  final_picks: 10
+  max_debate_rounds: 2
+  agent_timeout_s: 240
+  agent_retries: 2             # extra attempts after the first
+  retry_backoff_s: 3
+  history_days: 250
+  holding_period_days: 7       # paper-trade evaluation horizon
+
+portfolio_rules:
+  max_single_position_pct: 20
+  max_sector_pct: 40
+
+runs_dir: runs
+paper_trade_log: data/paper_trades.jsonl
+
+# ---- Events the APIs cannot supply reliably: add by hand ----------------
+manual_events:
+  # - {date: "2026-12-10", type: POLICY, description: "RBI MPC decision (verify date)", symbol: null}
+
+# ---- Schedule (used by `python main.py schedule`; GitHub Action in .github/) ----
+schedule:
+  timezone: Asia/Kolkata
+  runs:
+    - {day: sun, time: "19:00"}
+    - {day: wed, time: "19:00"}
+    - {day: fri, time: "19:00"}
+
+notify:
+  telegram: false
+  email: false

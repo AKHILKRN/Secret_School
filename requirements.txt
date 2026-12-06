@@ -1,0 +1,10 @@
+pydantic>=2.5
+pyyaml>=6.0
+python-dotenv>=1.0
+pandas>=2.0
+numpy>=1.24
+requests>=2.31
+yfinance>=0.2.40        # real price/fundamental/news provider
+anthropic>=0.40         # LLM provider (not needed for --mock dry run)
+apscheduler>=3.10       # only for `python main.py schedule`
+pytest>=7.4
